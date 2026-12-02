@@ -1,23 +1,25 @@
 # homebrew-tap
 
-Homebrew Tap & prebuilt macOS ARM64 binaries for [OpenGNB](https://github.com/opengnb/opengnb) (`gnb`, `gnb_ctl`, `gnb_crypto`, `gnb_es`).
+Prebuilt macOS ARM64 package, one-line installer, and Homebrew Tap for [OpenGNB](https://github.com/opengnb/opengnb) (`gnb`, `gnb_ctl`, `gnb_crypto`, `gnb_es`).
 
-## Install via Homebrew
+## Option 1: Without Homebrew (One-Line Install, No Compiler Required)
 
-On macOS Apple Silicon (`arm64`), Homebrew installs the prebuilt signed binaries directly (no Xcode/compiler required):
+Installs the Developer-ID signed prebuilt binaries directly from `dist/opengnb-macos-arm64.tar.gz` in this repository to `/usr/local/bin/`:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dayuer/homebrew-tap/main/install.sh | sudo sh
+```
+
+Or download the archive directly from this repo:
+- File in git: [`dist/opengnb-macos-arm64.tar.gz`](dist/opengnb-macos-arm64.tar.gz)
+- Direct URL: `https://raw.githubusercontent.com/dayuer/homebrew-tap/main/dist/opengnb-macos-arm64.tar.gz`
+
+## Option 2: With Homebrew
+
+On macOS Apple Silicon (`arm64`), Homebrew also installs the prebuilt signed binaries directly (no Xcode/compiler required):
 
 ```bash
 brew install dayuer/tap/opengnb
-```
-
-## Direct Download (No Homebrew / No Compiler)
-
-Prebuilt archive is committed directly in this repository at `dist/opengnb-macos-arm64.tar.gz` and also attached to [Releases](https://github.com/dayuer/homebrew-tap/releases/latest):
-
-```bash
-curl -fsSLO https://raw.githubusercontent.com/dayuer/homebrew-tap/main/dist/opengnb-macos-arm64.tar.gz
-tar -xzf opengnb-macos-arm64.tar.gz
-sudo cp opengnb-1.6.9-macos-arm64/bin/* /usr/local/bin/
 ```
 
 ## Verify
