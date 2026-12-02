@@ -7,7 +7,7 @@ class Opengnb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dayuer/homebrew-opengnb/releases/download/v1.6.9/opengnb-macos-arm64.tar.gz"
+      url "https://github.com/dayuer/homebrew-tap/releases/download/v1.6.9/opengnb-macos-arm64.tar.gz"
       sha256 "bc38834c3c5814a50e5113675ea06f06435ddce7d2a06f88c7db1258e0e61034"
     end
     on_intel do
